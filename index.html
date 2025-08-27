@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: "Verdana", sans-serif;
+      background: #F2C078;
+      color: #222;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      padding:20px;
+      background: #222;
+      color: white;
+      width: 98%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 999;
+    
+    }
+
+    header h4 {
+      margin: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #F2C078;
+    }
+
+    section {
+      margin: 10px auto;
+      padding: 60px 20px;
+      max-width: 1000px;
+      background: #FAEDCA;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 28px;
+      color: #222;
+    }
+
+    #homePage {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 30px;
+    }
+
+    #homePage img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 1px solid #222;
+    }
+
+    #homePage h1 {
+      font-size: 34px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    #homePage h2 {
+      font-size: 20px;
+      color: #333;
+    }
+
+    #aboutMePage p {
+      font-size: 16px;
+      line-height: 1.6;
+      text-align: justify;
+      color: #333;
+    }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .education-grid img {
+      max-height: 70px;
+      margin-bottom: 10px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .skills-grid ion-icon {
+      font-size: 36px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .contact-icons {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 20px;
+      font-size: 34px;
+    }
+
+    .contact-icons div {
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+      color: #222;
+    }
+
+    .contact-icons div:hover {
+      transform: scale(1.2);
+      color: #F2C078;
+    }
+
+    .contact-icons p {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h4>e-Portfolio</h4>
+    <nav>
+      <a href="#homePage">Home</a>
+      <a href="#aboutMePage">About</a>
+      <a href="#educationPage">Education</a>
+      <a href="#skillsPage">Skills</a>
+      <a href="#contactPage">Contacts</a>
+    </nav>
+  </header>
+
+  <section id="homePage" style="margin-top: 70px;">
+    <img src="portfolio_img.png" alt="Profile Picture">
+    <div>
+      <h1><span style="color:#222;">Alyana Abelada</span></h1>
+      <h2>4th-year IT Student | Programmer</h2>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 25px; margin-top: 10px; font-size: 22px;">
+        <ion-icon name="logo-facebook"></ion-icon>
+        <p style="font-size:12px; margin:5px 0 0;">Facebook</p>
+     
+      
+        <ion-icon name="logo-instagram"></ion-icon>
+        <p style="font-size:12px; margin:5px 0 0;">Instagram</p>
+     
+    </div>
+  </div>
+  </section>
+
+  <section id="aboutMePage">
+    <h1>About Me</h1>
+    <p>
+      I'm Alyana Abelada, a 4th-year Information Technology student at STI West Negros University.  
+      I am passionate about technology, programming, and innovation.  
+      My experience includes working with Java, JavaScript, HTML, CSS, and Arduino programming, as well as building robotics projects.  
+      I am also skilled in MS Word, PowerPoint, Excel, and video editing.  
+      My goal is to keep learning and growing as an IT professional, using my skills to contribute to meaningful and innovative projects.
+
+
+  </section>
+
+  <section id="educationPage">
+    <h1>Education</h1>
+    <div class="education-grid">
+      <div>
+        <img src="STI_logo.png" alt="STI Logo">
+        <p><b>2022-2026:</b> College</p>
+        <p>BS in Information Technology</p>
+        <p>STI West Negros University</p>
+      </div>
+      <div>
+        <img src="STI_logo.png" alt="STI Logo">
+        <p><b>2020-2022:</b> Senior High</p>
+        <p>IT in Mobile App & Web Development</p>
+        <p>STI West Negros University</p>
+      </div>
+      <div>
+        <img src="LMNHS_logo.png" alt="LMNHS Logo">
+        <p><b>2016-2020:</b> Junior High</p>
+        <p>Luisa Medel National High School</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skillsPage">
+    <h1>Skills</h1>
+    <div class="skills-grid">
+      <div>
+        <ion-icon name="document-text-outline"></ion-icon>
+        <p>MS Word, PowerPoint, Excel</p>
+      </div>
+      <div>
+        <ion-icon name="code-slash-outline"></ion-icon>
+        <p>Java, JavaScript, HTML, CSS, Arduino</p>
+      </div>
+      <div>
+        <ion-icon name="hardware-chip-outline"></ion-icon>
+        <p>Robotics (Arduino)</p>
+      </div>
+      <div>
+        <ion-icon name="videocam-outline"></ion-icon>
+        <p>Video Editing</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactPage">
+    <h1>Contacts</h1>
+    <div class="contact-icons">
+      <div>
+        <ion-icon name="mail-outline"></ion-icon>
+        <p>Gmail</p>
+        <p>alyanaabelada08@gmail.com</p>
+      </div>
+      <div>
+        <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+        <p>Viber</p>
+        <p>+63 9296678542</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
